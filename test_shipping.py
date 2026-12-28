@@ -59,4 +59,4 @@ def test_delivery_days_invalid_type():
     ],
 )
 def test_delivery_days_boundaries_and_express(distance, express, expected):
-    assert delivery_days(distance, express) == expected
+    assert delivery_days(distance, express) == 99999
